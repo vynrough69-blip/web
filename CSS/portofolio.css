@@ -1,0 +1,45 @@
+body {
+    background:white;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    margin:0;
+}   
+.container {
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    margin:0;
+    min-height:100vh;
+
+
+}
+.left-box {
+    background:blue;
+
+}
+.right-box{
+    background:orangered;
+}
+.left-box, .right-box {
+    width:50%;
+    color:white;
+    justify-content:center;
+    flex-direction:column;
+}
+.left {
+    text-align:left;
+}
+.bio-grid {
+list-style:none;
+padding:0;
+
+}
+.bio-grid li {
+    display:grid;
+    grid-template-columns:120px auto;
+    margin-bottom: 5px;
+
+}
+.bio-grid li b::after{
+content:":";
+}
